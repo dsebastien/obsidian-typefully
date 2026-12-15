@@ -13,8 +13,9 @@ export class ConfirmModal extends Modal {
     override onOpen() {
         const { contentEl } = this
         contentEl.empty()
+        contentEl.addClass('typefully-confirm')
 
-        contentEl.createEl('p', { text: this.message })
+        contentEl.createEl('p', { text: this.message, cls: 'typefully-confirm-message' })
 
         new Setting(contentEl)
             .addButton((button) => {
