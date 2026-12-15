@@ -1,5 +1,13 @@
 # Release Notes
 
+## 4.2.1 (2026-12-15)
+
+### Fixed
+
+- Lists keep their bullets when you export a note to PDF. The plugin's styles reset some of Obsidian's own styles. Now they apply only to the plugin itself.
+- Lists in the images made from a note have one bullet per item.
+- The plugin no longer changes the mouse cursor on the buttons of other Obsidian windows.
+
 ## 4.2.0 (2026-10-03)
 
 ### Your API key is now kept in Obsidian's secret storage
